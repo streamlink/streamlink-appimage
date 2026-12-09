@@ -7,7 +7,7 @@ git:
   ref: 8.6.3
 builds:
   aarch64:
-    image: ghcr.io/streamlink/appimage-buildenv-aarch64@sha256:57ed2d8f1f4de0a41a1acc818eb7c30d6912d0eb942d15b268afb8a08506e805
+    image: ghcr.io/streamlink/appimage-buildenv-aarch64@sha256:cf277280e95588e40f86b123e5774c071d7abc476a52522b08452dc52340fe08
     tag: manylinux_2_28_aarch64
     abi: cp315-cp315
     bundles:
@@ -25,7 +25,7 @@ builds:
           - from: BUILDINFO.txt
             to: usr/share/ffmpeg/buildinfo.txt
   x86_64:
-    image: ghcr.io/streamlink/appimage-buildenv-x86_64@sha256:82c8b454424664ecc2f9c958e788ebe87a83cfc4e884c943f8948c2d6ef5097b
+    image: ghcr.io/streamlink/appimage-buildenv-x86_64@sha256:0965ca694640f913a1f5c3abadfde9c1b5d88c852da9bed31dbdeb0758ebd4e9
     tag: manylinux_2_28_x86_64
     abi: cp315-cp315
     bundles:
