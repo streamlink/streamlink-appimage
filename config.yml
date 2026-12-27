@@ -4,7 +4,7 @@ app:
   entry: streamlink
 git:
   repo: https://github.com/streamlink/streamlink.git
-  ref: 8.6.3
+  ref: 8.7.0
 builds:
   aarch64:
     image: ghcr.io/streamlink/appimage-buildenv-aarch64@sha256:cf277280e95588e40f86b123e5774c071d7abc476a52522b08452dc52340fe08
